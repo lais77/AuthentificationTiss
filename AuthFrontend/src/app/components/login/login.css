@@ -1,0 +1,21 @@
+:root{
+	--bg: #f4f7ff;
+	--card: #ffffff;
+	--accent: #6c63ff;
+	--muted: #6b7280;
+}
+
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+body{background:var(--bg);margin:0}
+.auth-page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.card{width:360px;background:var(--card);border-radius:12px;padding:28px;box-shadow:0 10px 30px rgba(15,23,42,0.08);text-align:left}
+.brand{font-weight:700;color:#6c63ff;font-size:20px;margin-bottom:6px; }
+h2{margin:0 0 16px 0;color:#0f172a}
+label{display:block;font-size:13px;color:var(--muted);margin-top:12px}
+input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #e6e9ef;margin-top:6px}
+.actions{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+.btn{padding:10px 16px;border-radius:8px;border:none;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,#6c63ff,#4f46e5);color:#fff}
+.link{color:var(--muted);text-decoration:none;font-size:13px}
+
+.card .help{margin-top:12px;font-size:13px;color:var(--muted)}

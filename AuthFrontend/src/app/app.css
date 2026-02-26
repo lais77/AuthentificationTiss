@@ -1,0 +1,8 @@
+/* Global app styles */
+:root{--bg:#f4f7ff}
+html,body{height:100%}
+body{margin:0;background:var(--bg);font-family:Inter,system-ui,Arial,sans-serif;color:#0f172a}
+a{color:inherit}
+
+/* small utilities */
+.container{max-width:1100px;margin:0 auto;padding:12px}

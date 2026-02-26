@@ -1,0 +1,18 @@
+<div class="auth-page">
+  <div class="card">
+    <div class="brand">Authentication Tiss</div>
+    <h2>Se connecter</h2>
+    <form (ngSubmit)="login()">
+      <label>Nom d'utilisateur</label>
+      <input [(ngModel)]="credentials.username" name="username" required />
+
+      <label>Mot de passe</label>
+      <input [(ngModel)]="credentials.password" name="password" type="password" required />
+
+      <div class="actions">
+        <button class="btn primary" type="submit">Se connecter</button>
+        <a class="link" routerLink="/register">Créer un compte</a>
+      </div>
+    </form>
+  </div>
+</div>
